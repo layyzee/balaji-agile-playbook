@@ -1,58 +1,44 @@
-# Balaji AI Workbench & Agile Delivery Playbook 🚀
+# Agile Delivery Playbook
 
-Welcome to your personal AI-powered professional productivity environment and published delivery framework.
+A working collection of Agile delivery material by Balaji Palani — prompt
+templates, ceremony and communication aids, and small interactive tools for
+Scrum Masters and delivery leads. It is the playbook behind the live site,
+not a product with users or support commitments.
 
-🌐 **Live Playbook Web App:** [https://layyzee.github.io/balaji-agile-playbook/](https://layyzee.github.io/balaji-agile-playbook/)  
-📦 **GitHub Repository:** [https://github.com/layyzee/balaji-agile-playbook](https://github.com/layyzee/balaji-agile-playbook)
+**Live site:** https://layyzee.github.io/balaji-agile-playbook/
 
----
+## What's here
 
-## 💼 Executive Showcase: How to Pitch This in Interviews
+| Folder | Contents |
+|---|---|
+| `01_agile_hub/` | Agile/Scrum prompts and templates |
+| `02_career_and_communication/` | Business English and interview-prep material |
+| `03_automations/` | Copy-paste automation prompts (e.g. meeting action extraction) |
+| `05_agents_and_skills/` | AI persona prompts (Scrum Coach, Mock Interviewer) |
+| `config/` | Configuration templates (`.env.example` — placeholders only) |
+| `docs/` | Workbench guide and roadmap |
+| `index.html` | The live playbook web app (static, GitHub Pages) |
 
-When interviewers ask: **"Have you done anything hands-on with AI in your Agile practice?"**
+## What the live app does
 
-> *"Yes! I architected and published an AI-powered Agile Delivery Playbook and Workbench deployed live on GitHub Pages. It bridges modern AI prompt engines with Scrum, Jira, and Confluence practices to eliminate routine ceremony overhead, saving 3–4 hours per sprint.*  
->  
-> *It features interactive Definition of Ready (DoR) and Definition of Done (DoD) quality gates, automated INVEST user story and Gherkin criteria generators, end-to-end STAR resolution frameworks across all 8 Scrum lifecycle phases, and executive communication templates that keep stakeholders aligned."*
+The static web app bundles interactive Definition of Ready / Definition of
+Done quality gates, INVEST user-story and Gherkin criteria generators, and
+communication templates. Everything runs client-side in the browser; there is
+no backend, account, or data collection.
 
----
+## Honest limits
 
-## 🎯 Primary Objectives
+- Templates and prompts are starting points — they need a human to adapt them
+  to a real team and context.
+- The generators structure input you provide; they do not validate that the
+  underlying story or criteria are correct.
+- Material is added as it is used in practice, so coverage is uneven.
 
-1. **AI Agents & Reusable Skills**: Build specialized AI personas (e.g., Scrum Coach, Mock Interviewer) and Antigravity skills.
-2. **Scrum Master & Agile Coaching**: Equip yourself with retrospective frameworks, user story polishers, and metric analyzers.
-3. **Task Automation**: Eliminate repetitive manual work like meeting summarization, action item extraction, and status reporting.
-4. **Interactive Dashboards**: Build lightweight, visual web apps (like Streamlit or Generative UI) for sprint health and metrics.
-5. **Business English & Interview Preparation**: Master executive communication, email drafting, and STAR-method interview practice.
-6. **Step-by-Step AI Learning**: Safely learn Python, APIs, Model Context Protocol (MCP), and automation from the ground up.
+## Getting started
 
----
+- Read [docs/WORKBENCH_GUIDE.md](docs/WORKBENCH_GUIDE.md) for how the sections
+  fit together.
+- See [docs/ROADMAP.md](docs/ROADMAP.md) for what is planned next.
+- Or just open the [live site](https://layyzee.github.io/balaji-agile-playbook/).
 
-## 📂 Workbench Structure
-
-```text
-Balaji-AI-Workbench/
-│
-├── 01_agile_hub/                 # Agile & Scrum Master coaching toolkit
-├── 02_career_and_communication/  # Business English, executive presence, and interview prep
-├── 03_automations/               # Time-saving scripts and routine workflow automations
-├── 04_apps_and_dashboards/       # Interactive visual apps (Streamlit, UI widgets)
-├── 05_agents_and_skills/         # Custom AI agents & Antigravity skills
-├── 06_learning_lab/              # Step-by-step tutorials, API tests, and MCP experiments
-│
-├── docs/                         # Guides, roadmaps, and cheat sheets
-│   ├── WORKBENCH_GUIDE.md        # Comprehensive usage instructions
-│   └── ROADMAP.md                # Learning path and milestone tracker
-│
-├── config/                       # Configuration templates (.env.example)
-├── .gitignore                    # Keeps secrets and temporary files out of version control
-└── README.md                     # This file
-```
-
----
-
-## 🧭 Getting Started
-
-1. **Read the Guide:** Check out [docs/WORKBENCH_GUIDE.md](file:///Users/layyzee/Downloads/Balaji-AI-Workbench/docs/WORKBENCH_GUIDE.md) to understand how to interact with each section.
-2. **Review your Milestones:** Visit [docs/ROADMAP.md](file:///Users/layyzee/Downloads/Balaji-AI-Workbench/docs/ROADMAP.md) to pick your first project or learning module.
-3. **Pair Program with AI:** Ask your AI assistant to guide you through any folder or exercise whenever you are ready!
+All rights reserved.
